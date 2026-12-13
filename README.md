@@ -14,4 +14,4 @@ There Is No Game: Wrong Dimension - https://store.steampowered.com/app/1240210/T
 Please, Don’t Touch Anything - https://store.steampowered.com/app/354240/Please_Dont_Touch_Anything/
 
 
-Thanks so much Retrocrow and Hack Club for giving me an opportunity to create something!
+Thanks so much Retrocrow and Hack Club for giving me an opportunity to create something! This is my first real game and I'm excited to learn more!
